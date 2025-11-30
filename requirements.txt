@@ -1,0 +1,7 @@
+streamlit
+transformers
+torch
+librosa
+soundfile
+numpy
+gtts
